@@ -1,10 +1,12 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>EPF Projection Calculator</title>
-    <meta name="description" content="Calculate and visualize your Employee Provident Fund (EPF) projection until age 60.">
+    <meta name="descriptions"
+        content="Calculate and visualize your Employee Provident Fund (EPF) projection until age 60.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
@@ -12,6 +14,7 @@
     <script src="https://cdn.jsdelivr.net/npm/chart.js" defer></script>
     <script src="script.js" defer></script>
 </head>
+
 <body>
     <button id="theme-toggle" class="theme-toggle" aria-label="Toggle theme" title="Toggle Light/Dark Mode">🌓</button>
     <div class="background-blobs">
@@ -36,7 +39,7 @@
                             <label for="current-balance">Current EPF Balance (₹)</label>
                             <input type="number" id="current-balance" value="500000" min="0" required>
                         </div>
-                        
+
                         <div class="input-group">
                             <label for="current-age">Current Age</label>
                             <input type="number" id="current-age" value="30" min="18" max="59" required>
@@ -118,7 +121,8 @@
         <section class="glass-panel table-section">
             <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.5rem;">
                 <h2 style="margin-bottom: 0;">Year-by-Year Breakdown</h2>
-                <button type="button" class="btn-secondary" id="download-btn" style="padding: 0.5rem 1rem; font-size: 0.9rem; flex: none;">📥 Export to Excel</button>
+                <button type="button" class="btn-secondary" id="download-btn"
+                    style="padding: 0.5rem 1rem; font-size: 0.9rem; flex: none;">📥 Export to Excel</button>
             </div>
             <div class="table-wrapper">
                 <table id="results-table">
@@ -142,4 +146,5 @@
         </section>
     </main>
 </body>
+
 </html>
